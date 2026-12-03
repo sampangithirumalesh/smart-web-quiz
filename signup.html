@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signup | Smart Web Quiz</title><link rel="stylesheet" href="assets/css/style.css"></head><body><div class="app">
+    <header class="header">
+      <button class="mobile-menu" id="menuToggle">☰</button>
+      <a class="logo" href="index.html"><span class="logo-mark">S</span>Smart Web Quiz</a>
+      <nav class="nav">
+        <a class="" href="index.html">Home</a>
+        <a class="" href="tutorials.html">Tutorials</a>
+        <a class="" href="practice.html">Practice</a>
+        <a class="" href="mock-tests.html">Mock Tests</a>
+        <a class="" href="interview.html">Interview</a>
+        <a class="" href="leaderboard.html">Leaderboard</a>
+      </nav>
+      <div class="search"><span>⌕</span><input id="globalSearch" placeholder="Search topics..." /></div>
+      <div class="user-actions"><a class="btn btn-outline btn-sm" href="login.html">Login</a><a class="btn btn-primary btn-sm" href="signup.html">Sign up</a></div>
+    </header>
+    <div class="layout"><main class="main">
+<div class="form-card card"><div class="center"><div class="logo" style="justify-content:center"><span class="logo-mark">S</span>Smart Web Quiz</div><h1>Create account</h1><p class="muted">Start your learning journey.</p></div>
+<form onsubmit="event.preventDefault();location.href='index.html'"><div class="form-group"><label>Full Name</label><input required placeholder="Your name"></div><div class="form-group"><label>Email</label><input type="email" required placeholder="you@example.com"></div><div class="form-group"><label>Password</label><input type="password" required></div><div class="form-group"><label>Confirm Password</label><input type="password" required></div><div class="form-group"><label>College</label><input placeholder="College name"></div><div class="form-group"><label>Course</label><input placeholder="B.Tech CSE"></div><p><label><input type="checkbox" required> I agree to the Terms and Conditions.</label></p><button class="btn btn-primary" style="width:100%">Create Account</button></form><p class="center">Already have an account? <a href="login.html" style="color:var(--primary)">Login</a></p></div>
+</main></div><div class="toast" id="toast"></div></div><script src="assets/js/app.js"></script></body></html>
